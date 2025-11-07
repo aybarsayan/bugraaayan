@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bugra@ayan:~$ portfolio --show</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Matrix Background -->
+    <canvas id="matrix-canvas"></canvas>
+
+    <!-- CRT Effect Overlay -->
+    <div class="crt-overlay"></div>
+
+    <!-- Terminal Container -->
+    <div class="terminal-container">
+
+        <!-- Navigation Terminal -->
+        <nav class="terminal-nav">
+            <div class="terminal-header">
+                <span class="terminal-title">bugra@ayan:~$</span>
+                <div class="terminal-controls">
+                    <span class="control minimize">_</span>
+                    <span class="control maximize">□</span>
+                    <span class="control close">×</span>
+                </div>
+            </div>
+            <div class="nav-content">
+                <span class="prompt">root@portfolio:~#</span>
+                <div class="nav-links">
+                    <a href="#home" class="nav-link" data-command="home">[HOME]</a>
+                    <a href="#about" class="nav-link" data-command="about">[ABOUT]</a>
+                    <a href="#skills" class="nav-link" data-command="skills">[SKILLS]</a>
+                    <a href="#experience" class="nav-link" data-command="exp">[EXP]</a>
+                    <a href="#projects" class="nav-link" data-command="projects">[PROJECTS]</a>
+                    <a href="#publications" class="nav-link" data-command="pubs">[PUBLICATIONS]</a>
+                    <a href="#conferences" class="nav-link" data-command="conf">[CONFERENCES]</a>
+                    <a href="#contact" class="nav-link" data-command="contact">[CONTACT]</a>
+                </div>
+                <span class="cursor-blink">_</span>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero terminal-window" id="home">
+            <div class="terminal-header">
+                <span class="terminal-title">~/home/bugra-ayan</span>
+                <span class="terminal-badge">root@localhost</span>
+            </div>
+            <div class="terminal-content">
+                <pre class="ascii-art">
+ ____                            _
+| __ ) _   _  __ _ _ __ __ _    / \   _   _  __ _ _ __
+|  _ \| | | |/ _` | '__/ _` |  / _ \ | | | |/ _` | '_ \
+| |_) | |_| | (_| | | | (_| | / ___ \| |_| | (_| | | | |
+|____/ \__,_|\__, |_|  \__,_|/_/   \_\\__, |\__,_|_| |_|
+             |___/                    |___/
+                </pre>
+                <div class="typing-container">
+                    <p class="terminal-line"><span class="prompt-symbol">$</span> <span class="typed-text"></span><span class="typing-cursor">|</span></p>
+                </div>
+                <div class="info-display">
+                    <p><span class="key">ROLE:</span> <span class="value">Daire Başkanı | T.C. Cumhurbaşkanlığı İletişim Başkanlığı</span></p>
+                    <p><span class="key">EXPERTISE:</span> <span class="value">Blockchain • AI • Web3 • Cybersecurity</span></p>
+                    <p><span class="key">STATUS:</span> <span class="value blink">ONLINE</span> <span class="status-dot"></span></p>
+                    <p><span class="key">LOCATION:</span> <span class="value">Ankara, TR</span></p>
+                    <p><span class="key">EDUCATION:</span> <span class="value">PhD Candidate (Blockchain) @ Gazi University</span></p>
+                </div>
+                <div class="command-prompt">
+                    <p><span class="prompt-symbol">$</span> cat /usr/local/bio.txt</p>
+                    <p class="bio-text">
+                        >> Initializing profile data...<br>
+                        >> Loading: [████████████████████] 100%<br>
+                        >> Web3 Derneği Türkiye - Founder<br>
+                        >> EMO Ankara - AI & Blockchain Commission Chair<br>
+                        >> 10+ Books Published | 7 TEDx Talks | 10+ Years Experience<br>
+                        >> Building the future, one block at a time.
+                    </p>
+                </div>
+                <div class="action-buttons">
+                    <button class="terminal-button" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                        <span class="btn-icon">></span> CONNECT
+                    </button>
+                    <button class="terminal-button" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+                        <span class="btn-icon">></span> VIEW_PROJECTS
+                    </button>
+                    <button class="terminal-button" onclick="document.getElementById('conferences').scrollIntoView({behavior: 'smooth'})">
+                        <span class="btn-icon">></span> CONFERENCES
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about terminal-window" id="about">
+            <div class="terminal-header">
+                <span class="terminal-title">~/about/personal-info.sh</span>
+                <span class="terminal-badge">executing...</span>
+            </div>
+            <div class="terminal-content">
+                <p class="terminal-line"><span class="prompt-symbol">$</span> ./get_personal_info.sh --verbose</p>
+                <div class="code-block">
+                    <pre><code><span class="comment">#!/bin/bash</span>
+<span class="comment"># Personal Information Script</span>
+
+<span class="keyword">function</span> <span class="function">get_info</span>() {
+    <span class="variable">NAME</span>=<span class="string">"Buğra Ayan"</span>
+    <span class="variable">BIRTH_YEAR</span>=<span class="number">1989</span>
+    <span class="variable">BIRTH_PLACE</span>=<span class="string">"Erzurum, Turkey"</span>
+
+    <span class="keyword">echo</span> <span class="string">"╔════════════════════════════════════════╗"</span>
+    <span class="keyword">echo</span> <span class="string">"║      SYSTEM ADMINISTRATOR INFO         ║"</span>
+    <span class="keyword">echo</span> <span class="string">"╚════════════════════════════════════════╝"</span>
+
+    <span class="keyword">echo</span> <span class="string">"[*] Name: $NAME"</span>
+    <span class="keyword">echo</span> <span class="string">"[*] Born: $BIRTH_YEAR in $BIRTH_PLACE"</span>
+    <span class="keyword">echo</span> <span class="string">"[*] Education:"</span>
+    <span class="keyword">echo</span> <span class="string">"    ├─ PhD: Blockchain @ Gazi University (2020-present)"</span>
+    <span class="keyword">echo</span> <span class="string">"    ├─ MSc: AI @ Gazi University (2016-2020)"</span>
+    <span class="keyword">echo</span> <span class="string">"    └─ BSc: EE @ KTU (completed)"</span>
+}</code></pre>
+                </div>
+                <div class="stats-display">
+                    <div class="stat-item">
+                        <span class="stat-label">// BOOKS_WRITTEN</span>
+                        <span class="stat-value">0x0A+</span>
+                        <span class="stat-decoded">(10+)</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">// TEDX_TALKS</span>
+                        <span class="stat-value">0x07</span>
+                        <span class="stat-decoded">(7)</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">// YEARS_EXP</span>
+                        <span class="stat-value">0x0A+</span>
+                        <span class="stat-decoded">(10+)</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">// AWARDS</span>
+                        <span class="stat-value">0x05+</span>
+                        <span class="stat-decoded">(5+)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills terminal-window" id="skills">
+            <div class="terminal-header">
+                <span class="terminal-title">~/skills/tech-stack.json</span>
+                <span class="terminal-badge">readonly</span>
+            </div>
+            <div class="terminal-content">
+                <p class="terminal-line"><span class="prompt-symbol">$</span> cat tech-stack.json | jq '.'</p>
+                <div class="code-block">
+                    <pre><code>{
+  <span class="json-key">"blockchain"</span>: {
+    <span class="json-key">"platforms"</span>: [
+      <span class="string">"Ethereum"</span>, <span class="string">"Polygon"</span>, <span class="string">"Binance Smart Chain"</span>,
+      <span class="string">"Algorand"</span>, <span class="string">"Moonbeam"</span>, <span class="string">"Polkadot"</span>,
+      <span class="string">"Avalanche"</span>, <span class="string">"Solana"</span>, <span class="string">"Near Protocol"</span>,
+      <span class="string">"Cosmos"</span>, <span class="string">"Cardano"</span>, <span class="string">"Arbitrum"</span>,
+      <span class="string">"Optimism"</span>, <span class="string">"zkSync"</span>
+    ],
+    <span class="json-key">"smart_contracts"</span>: [
+      <span class="string">"Solidity"</span>, <span class="string">"Vyper"</span>, <span class="string">"Rust"</span>,
+      <span class="string">"PyTeal"</span>, <span class="string">"TEAL"</span>
+    ],
+    <span class="json-key">"tools"</span>: [
+      <span class="string">"Hardhat"</span>, <span class="string">"Truffle"</span>, <span class="string">"Remix"</span>,
+      <span class="string">"Foundry"</span>, <span class="string">"Web3.js"</span>, <span class="string">"Ethers.js"</span>,
+      <span class="string">"MetaMask"</span>, <span class="string">"IPFS"</span>, <span class="string">"The Graph"</span>
+    ],
+    <span class="json-key">"level"</span>: <span class="string">"███████████░"</span> <span class="comment">// 95%</span>
+  },
+  <span class="json-key">"artificial_intelligence"</span>: {
+    <span class="json-key">"machine_learning"</span>: [
+      <span class="string">"Supervised Learning"</span>, <span class="string">"Unsupervised Learning"</span>,
+      <span class="string">"Reinforcement Learning"</span>, <span class="string">"Transfer Learning"</span>
+    ],
+    <span class="json-key">"deep_learning"</span>: [
+      <span class="string">"Neural Networks"</span>, <span class="string">"CNNs"</span>, <span class="string">"RNNs"</span>, <span class="string">"LSTMs"</span>,
+      <span class="string">"Transformers"</span>, <span class="string">"GANs"</span>, <span class="string">"Autoencoders"</span>
+    ],
+    <span class="json-key">"nlp"</span>: [
+      <span class="string">"Text Classification"</span>, <span class="string">"Sentiment Analysis"</span>,
+      <span class="string">"NER"</span>, <span class="string">"Question Answering"</span>, <span class="string">"Chatbots"</span>,
+      <span class="string">"Language Models (GPT, BERT)"</span>
+    ],
+    <span class="json-key">"computer_vision"</span>: [
+      <span class="string">"Image Classification"</span>, <span class="string">"Object Detection"</span>,
+      <span class="string">"Image Segmentation"</span>, <span class="string">"Face Recognition"</span>
+    ],
+    <span class="json-key">"frameworks"</span>: [
+      <span class="string">"TensorFlow"</span>, <span class="string">"PyTorch"</span>, <span class="string">"Keras"</span>,
+      <span class="string">"scikit-learn"</span>, <span class="string">"OpenCV"</span>, <span class="string">"Hugging Face"</span>
+    ],
+    <span class="json-key">"level"</span>: <span class="string">"██████████░░"</span> <span class="comment">// 90%</span>
+  },
+  <span class="json-key">"digital_marketing"</span>: {
+    <span class="json-key">"seo"</span>: [
+      <span class="string">"On-Page SEO"</span>, <span class="string">"Off-Page SEO"</span>,
+      <span class="string">"Technical SEO"</span>, <span class="string">"Keyword Research"</span>,
+      <span class="string">"Link Building"</span>, <span class="string">"Content Optimization"</span>
+    ],
+    <span class="json-key">"social_media"</span>: [
+      <span class="string">"Social Media Strategy"</span>, <span class="string">"Content Marketing"</span>,
+      <span class="string">"Community Management"</span>, <span class="string">"Influencer Marketing"</span>,
+      <span class="string">"Social Media Ads"</span>, <span class="string">"Analytics"</span>
+    ],
+    <span class="json-key">"paid_advertising"</span>: [
+      <span class="string">"Google Ads"</span>, <span class="string">"Facebook Ads"</span>,
+      <span class="string">"LinkedIn Ads"</span>, <span class="string">"Twitter Ads"</span>,
+      <span class="string">"Programmatic Advertising"</span>
+    ],
+    <span class="json-key">"email_marketing"</span>: [
+      <span class="string">"Email Campaigns"</span>, <span class="string">"Automation"</span>,
+      <span class="string">"A/B Testing"</span>, <span class="string">"Segmentation"</span>,
+      <span class="string">"Newsletter Design"</span>
+    ],
+    <span class="json-key">"analytics"</span>: [
+      <span class="string">"Google Analytics"</span>, <span class="string">"Google Tag Manager"</span>,
+      <span class="string">"Data Studio"</span>, <span class="string">"Marketing Attribution"</span>,
+      <span class="string">"Conversion Optimization"</span>
+    ],
+    <span class="json-key">"content_strategy"</span>: [
+      <span class="string">"Content Planning"</span>, <span class="string">"Storytelling"</span>,
+      <span class="string">"Brand Voice"</span>, <span class="string">"Video Marketing"</span>,
+      <span class="string">"Podcasting"</span>, <span class="string">"Blogging"</span>
+    ],
+    <span class="json-key">"level"</span>: <span class="string">"█████████░░░"</span> <span class="comment">// 85%</span>
+  },
+  <span class="json-key">"programming"</span>: {
+    <span class="json-key">"languages"</span>: [
+      <span class="string">"Python"</span>, <span class="string">"JavaScript"</span>, <span class="string">"TypeScript"</span>,
+      <span class="string">"Solidity"</span>, <span class="string">"Rust"</span>, <span class="string">"Go"</span>, <span class="string">"Bash"</span>
+    ],
+    <span class="json-key">"level"</span>: <span class="string">"███████████░"</span> <span class="comment">// 93%</span>
+  },
+  <span class="json-key">"cybersecurity"</span>: {
+    <span class="json-key">"focus"</span>: [
+      <span class="string">"Infrastructure Security"</span>, <span class="string">"Smart Contract Audit"</span>,
+      <span class="string">"Penetration Testing"</span>, <span class="string">"Network Security"</span>
+    ],
+    <span class="json-key">"level"</span>: <span class="string">"██████████░░"</span> <span class="comment">// 88%</span>
+  },
+  <span class="json-key">"leadership"</span>: {
+    <span class="json-key">"roles"</span>: [
+      <span class="string">"Department Head"</span>, <span class="string">"Founder"</span>,
+      <span class="string">"Commission Chair"</span>, <span class="string">"Speaker"</span>
+    ],
+    <span class="json-key">"level"</span>: <span class="string">"███████████░"</span> <span class="comment">// 95%</span>
+  }
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience terminal-window" id="experience">
+            <div class="terminal-header">
+                <span class="terminal-title">~/experience/work-history.log</span>
+                <span class="terminal-badge">tail -f</span>
+            </div>
+            <div class="terminal-content">
+                <p class="terminal-line"><span class="prompt-symbol">$</span> git log --all --decorate --oneline --graph</p>
+                <div class="git-log">
+                    <div class="log-entry">
+                        <span class="git-branch">* <span class="branch-name">main</span></span>
+                        <span class="commit-hash">a3f9d2c</span>
+                        <span class="commit-date">[2024-Present]</span>
+                        <p class="commit-message"><span class="role">Bilgi İşlem Dairesi Daire Başkanı</span></p>
+                        <p class="commit-detail">@ T.C. Cumhurbaşkanlığı İletişim Başkanlığı</p>
+                        <p class="commit-desc">├─ Leading IT strategy for national communications</p>
+                        <p class="commit-desc">├─ Digital infrastructure & cybersecurity oversight</p>
+                        <p class="commit-desc">└─ AI-powered solutions development</p>
+                    </div>
+
+                    <div class="log-entry">
+                        <span class="git-branch">* <span class="branch-name">feature/commission</span></span>
+                        <span class="commit-hash">b7e4a1f</span>
+                        <span class="commit-date">[2024-Present]</span>
+                        <p class="commit-message"><span class="role">Yapay Zeka ve Blockchain Komisyonu Başkanı</span></p>
+                        <p class="commit-detail">@ Elektrik Mühendisleri Odası Ankara</p>
+                        <p class="commit-desc">├─ Managing 20,000+ engineers community</p>
+                        <p class="commit-desc">├─ AI & Blockchain education programs</p>
+                        <p class="commit-desc">└─ Technical events & workshops</p>
+                    </div>
+
+                    <div class="log-entry">
+                        <span class="git-branch">* <span class="branch-name">feature/teaching</span></span>
+                        <span class="commit-hash">c9a2e8d</span>
+                        <span class="commit-date">[2021-Present]</span>
+                        <p class="commit-message"><span class="role">Öğretim Görevlisi</span></p>
+                        <p class="commit-detail">@ Ankara Üniversitesi & Hacıbayramveli Üniversitesi</p>
+                        <p class="commit-desc">├─ Teaching: AI & Blockchain courses</p>
+                        <p class="commit-desc">└─ Research: Web3 technologies</p>
+                    </div>
+
+                    <div class="log-entry">
+                        <span class="git-branch">* <span class="branch-name">feature/web3-turkey</span></span>
+                        <span class="commit-hash">d5f3b9a</span>
+                        <span class="commit-date">[2021-Present]</span>
+                        <p class="commit-message"><span class="role">Kurucu</span></p>
+                        <p class="commit-detail">@ Web3 Derneği Türkiye</p>
+                        <p class="commit-desc">├─ Built Turkey's Web3 ecosystem</p>
+                        <p class="commit-desc">├─ Organized 50+ events & workshops</p>
+                        <p class="commit-desc">└─ Trained 1000+ developers</p>
+                    </div>
+
+                    <div class="log-entry">
+                        <span class="git-branch">* <span class="branch-name">feature/presidency</span></span>
+                        <span class="commit-hash">f4a8c7e</span>
+                        <span class="commit-date">[2015-2024]</span>
+                        <p class="commit-message"><span class="role">Mühendis</span></p>
+                        <p class="commit-detail">@ T.C. Cumhurbaşkanlığı</p>
+                        <p class="commit-desc">├─ Digital infrastructure development</p>
+                        <p class="commit-desc">├─ IT systems management & optimization</p>
+                        <p class="commit-desc">└─ Technical leadership & innovation</p>
+                    </div>
+
+                    <div class="log-entry">
+                        <span class="git-branch">* <span class="branch-name">develop</span></span>
+                        <span class="commit-hash">e8c1f4b</span>
+                        <span class="commit-date">[2009-Present]</span>
+                        <p class="commit-message"><span class="role">Yazar ve Araştırmacı</span></p>
+                        <p class="commit-detail">@ Independent</p>
+                        <p class="commit-desc">├─ Published 10+ technical books</p>
+                        <p class="commit-desc">├─ Numerous articles on tech & innovation</p>
+                        <p class="commit-desc">└─ Academic research papers</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects (Books & TEDx) -->
+        <section class="projects terminal-window" id="projects">
+            <div class="terminal-header">
+                <span class="terminal-title">~/projects/publications.db</span>
+                <span class="terminal-badge">sqlite3</span>
+            </div>
+            <div class="terminal-content">
+                <p class="terminal-line"><span class="prompt-symbol">$</span> SELECT * FROM books ORDER BY year DESC;</p>
+                <div class="database-table">
+                    <div class="table-header">
+                        <span>ID</span>
+                        <span>TITLE</span>
+                        <span>YEAR</span>
+                        <span>CATEGORY</span>
+                    </div>
+                    <div class="table-row">
+                        <span>10</span>
+                        <span>Moonbeam İle Akıllı Kontrat Geliştirme</span>
+                        <span>2021</span>
+                        <span class="tag">BLOCKCHAIN</span>
+                    </div>
+                    <div class="table-row">
+                        <span>09</span>
+                        <span>Polygon İle Blokzincir Geliştirme</span>
+                        <span>2021</span>
+                        <span class="tag">BLOCKCHAIN</span>
+                    </div>
+                    <div class="table-row">
+                        <span>08</span>
+                        <span>Covalent API</span>
+                        <span>2021</span>
+                        <span class="tag">API</span>
+                    </div>
+                    <div class="table-row">
+                        <span>07</span>
+                        <span>Dijital Varlık Sözlüğü</span>
+                        <span>2021</span>
+                        <span class="tag">WEB3</span>
+                    </div>
+                    <div class="table-row">
+                        <span>06</span>
+                        <span>Algorand İle Blokzincir Geliştirme</span>
+                        <span>2021</span>
+                        <span class="tag">BLOCKCHAIN</span>
+                    </div>
+                    <div class="table-row">
+                        <span>05</span>
+                        <span>Uygulamalarla Artırılmış Gerçeklik (Arkit ve Core ML)</span>
+                        <span>2020</span>
+                        <span class="tag">AR/VR</span>
+                    </div>
+                    <div class="table-row">
+                        <span>04</span>
+                        <span>Eyvah Çocuğum Dijital</span>
+                        <span>2019</span>
+                        <span class="tag">PARENTING</span>
+                    </div>
+                    <div class="table-row">
+                        <span>03</span>
+                        <span>Girişimcinin Başucu Kitabı (Dijital Girişimcinin Yol Haritası)</span>
+                        <span>2017</span>
+                        <span class="tag">STARTUP</span>
+                    </div>
+                    <div class="table-row">
+                        <span>02</span>
+                        <span>Sosyal Ağlar Tarihi</span>
+                        <span>2016</span>
+                        <span class="tag">SOCIAL</span>
+                    </div>
+                    <div class="table-row">
+                        <span>01</span>
+                        <span>App Inventor ile Mobil Uygulama Geliştirme</span>
+                        <span>2015</span>
+                        <span class="tag">MOBILE</span>
+                    </div>
+                </div>
+
+                <p class="terminal-line" style="margin-top: 2rem;"><span class="prompt-symbol">$</span> SELECT title, venue, url FROM tedx_talks ORDER BY date DESC;</p>
+                <div class="tedx-grid">
+                    <div class="tedx-card">
+                        <span class="tedx-icon">📚</span>
+                        <h3><a href="https://www.youtube.com/watch?v=mxfz1T4pOSM" target="_blank">17 Yılda 17 Ders</a></h3>
+                        <p class="tedx-topic">// TEDxKaradeniz Technical University</p>
+                    </div>
+                    <div class="tedx-card">
+                        <span class="tedx-icon">🔮</span>
+                        <h3><a href="https://www.youtube.com/watch?v=adUvXOHM7Cg" target="_blank">Karamsarlığın Uzun Tarihi</a></h3>
+                        <p class="tedx-topic">// TEDxGüç Kardeşler Üniversitesi</p>
+                    </div>
+                    <div class="tedx-card">
+                        <span class="tedx-icon">⚙️</span>
+                        <h3><a href="https://www.youtube.com/watch?v=UPSrpFmRDNg" target="_blank">Arafı Kodlamak</a></h3>
+                        <p class="tedx-topic">// TEDxGumushane University</p>
+                    </div>
+                    <div class="tedx-card">
+                        <span class="tedx-icon">🎯</span>
+                        <h3><a href="https://www.youtube.com/watch?v=4ceTYhWXPK0" target="_blank">Noktalar Yalnız Kalamaz</a></h3>
+                        <p class="tedx-topic">// TEDxBelediye Fen Lisesi</p>
+                    </div>
+                    <div class="tedx-card">
+                        <span class="tedx-icon">🧠</span>
+                        <h3><a href="https://www.ted.com/talks/bugra_ayan_merak" target="_blank">Merak</a></h3>
+                        <p class="tedx-topic">// TEDxZeyCdED (TED.com)</p>
+                    </div>
+                    <div class="tedx-card">
+                        <span class="tedx-icon">✨</span>
+                        <h3><a href="https://www.youtube.com/watch?v=LrSJwm3FiNQ" target="_blank">17 Yılda 17 Ders</a></h3>
+                        <p class="tedx-topic">// TEDxAnkaraUniversity</p>
+                    </div>
+                    <div class="tedx-card">
+                        <span class="tedx-icon">🌐</span>
+                        <h3><a href="https://www.youtube.com/watch?v=FRLfGly_Xg4" target="_blank">İnternet Sihirdir</a></h3>
+                        <p class="tedx-topic">// TEDxGündoğduKoleji</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic Publications Section -->
+        <section class="publications terminal-window" id="publications">
+            <div class="terminal-header">
+                <span class="terminal-title">~/academic/publications.bib</span>
+                <span class="terminal-badge">Google Scholar</span>
+            </div>
+            <div class="terminal-content">
+                <p class="terminal-line"><span class="prompt-symbol">$</span> python analyze_scholar.py --user=VHGqzNMAAAAJ</p>
+
+                <!-- Scholar Stats -->
+                <div class="scholar-stats">
+                    <div class="scholar-metric">
+                        <span class="metric-icon">📊</span>
+                        <div class="metric-content">
+                            <span class="metric-value">101</span>
+                            <span class="metric-label">Total Citations</span>
+                            <span class="metric-subtext">// 82 since 2020</span>
+                        </div>
+                    </div>
+                    <div class="scholar-metric">
+                        <span class="metric-icon">📈</span>
+                        <div class="metric-content">
+                            <span class="metric-value">h-index: 4</span>
+                            <span class="metric-label">Impact Factor</span>
+                            <span class="metric-subtext">// Consistent performance</span>
+                        </div>
+                    </div>
+                    <div class="scholar-metric">
+                        <span class="metric-icon">🎯</span>
+                        <div class="metric-content">
+                            <span class="metric-value">i10-index: 4</span>
+                            <span class="metric-label">High Impact Papers</span>
+                            <span class="metric-subtext">// 10+ citations each</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="terminal-line" style="margin-top: 2rem;"><span class="prompt-symbol">$</span> cat publications.bib | grep -E "@article|@book" | sort -r</p>
+
+                <!-- Publications List -->
+                <div class="publications-list">
+
+                    <!-- 2025 -->
+                    <div class="pub-year-section">
+                        <h3 class="pub-year">[2025]</h3>
+                        <div class="publication-item">
+                            <div class="pub-header">
+                                <span class="pub-type">[BOOK_CHAPTER]</span>
+                                <span class="pub-citations">🔥 New</span>
+                            </div>
+                            <h4 class="pub-title">Yapay Zekâ Sistemlerinin Türkiye'nin Güvenlik Meselelerine Yaklaşımı: Büyük Dil Modellerinin İletişimsel Analizi</h4>
+                            <p class="pub-authors">B Ayan, MM Ölmez, O Çoban, OF Bayındır</p>
+                            <p class="pub-venue">İletişim ve Diplomasi, 147-174</p>
+                        </div>
+                    </div>
+
+                    <!-- 2021 -->
+                    <div class="pub-year-section">
+                        <h3 class="pub-year">[2021]</h3>
+                        <div class="publication-item">
+                            <div class="pub-header">
+                                <span class="pub-type">[JOURNAL]</span>
+                                <span class="pub-citations">📌 11 citations</span>
+                            </div>
+                            <h4 class="pub-title">Can the blockchain-enabled interplanetary file system (Block-IPFS) be a solution for securely transferring imaging data for artificial intelligence research in oral and maxillofacial radiology?</h4>
+                            <p class="pub-authors">K Orhan, IS Bayrakdar, O Celik, <strong>B Ayan</strong>, E Polat</p>
+                            <p class="pub-venue">Imaging Science in Dentistry 51 (3), 337</p>
+                            <div class="pub-tags">
+                                <span class="pub-tag">Blockchain</span>
+                                <span class="pub-tag">IPFS</span>
+                                <span class="pub-tag">AI</span>
+                                <span class="pub-tag">Healthcare</span>
+                            </div>
+                        </div>
+
+                        <div class="publication-item">
+                            <div class="pub-header">
+                                <span class="pub-type">[BOOK]</span>
+                            </div>
+                            <h4 class="pub-title">Dijital Varlık Sözlüğü</h4>
+                            <p class="pub-authors"><strong>B Ayan</strong></p>
+                            <div class="pub-tags">
+                                <span class="pub-tag">Web3</span>
+                                <span class="pub-tag">Blockchain</span>
+                                <span class="pub-tag">Dictionary</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2019 -->
+                    <div class="pub-year-section">
+                        <h3 class="pub-year">[2019]</h3>
+                        <div class="publication-item">
+                            <div class="pub-header">
+                                <span class="pub-type">[JOURNAL]</span>
+                                <span class="pub-citations">⭐ 19 citations</span>
+                            </div>
+                            <h4 class="pub-title">Detection of islamophobic tweets on Twitter using sentiment analysis</h4>
+                            <p class="pub-authors"><strong>B Ayan</strong>, B Kuyumcu, B Ciylan</p>
+                            <p class="pub-venue">Gazi University Journal of Science Part C 7 (2), 495-502</p>
+                            <div class="pub-tags">
+                                <span class="pub-tag">NLP</span>
+                                <span class="pub-tag">Sentiment Analysis</span>
+                                <span class="pub-tag">Social Media</span>
+                            </div>
+                        </div>
+
+                        <div class="publication-item">
+                            <div class="pub-header">
+                                <span class="pub-type">[JOURNAL]</span>
+                                <span class="pub-citations">⭐ 16 citations</span>
+                            </div>
+                            <h4 class="pub-title">Twitter Üzerindeki İslamofobik twitlerin duygu analizi ile tespiti</h4>
+                            <p class="pub-authors"><strong>B Ayan</strong>, B Kuyumcu, B Ceylan</p>
+                            <p class="pub-venue">Gazi Üniversitesi Fen Bilimleri Dergisi Part C: Tasarım ve Teknoloji 7 (2)</p>
+                            <div class="pub-tags">
+                                <span class="pub-tag">AI</span>
+                                <span class="pub-tag">Text Mining</span>
+                                <span class="pub-tag">Turkish</span>
+                            </div>
+                        </div>
+
+                        <div class="publication-item">
+                            <div class="pub-header">
+                                <span class="pub-type">[JOURNAL]</span>
+                            </div>
+                            <h4 class="pub-title">PARİS VE CHRİSTCHURCH TERÖR SALDIRILARININ TWİTTER ÜZERİNDEKİ İSLAMOFOBİK SÖYLEME ETKİSİNİN DUYGU ANALİZİ İLE TESPİTİ</h4>
+                            <p class="pub-authors">M Küçükyılmaz, <strong>B Ayan</strong></p>
+                            <p class="pub-venue">Stratejik ve Sosyal Araştırmalar Dergisi 3 (3), 417-427</p>
+                            <div class="pub-tags">
+                                <span class="pub-tag">Data Science</span>
+                                <span class="pub-tag">Social Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2016 -->
+                    <div class="pub-year-section">
+                        <h3 class="pub-year">[2016]</h3>
+                        <div class="publication-item">
+                            <div class="pub-header">
+                                <span class="pub-type">[BOOK]</span>
+                                <span class="pub-citations">🔥 51 citations</span>
+                            </div>
+                            <h4 class="pub-title">Sosyal Ağlar Tarihi</h4>
+                            <p class="pub-authors"><strong>B Ayan</strong></p>
+                            <p class="pub-venue">Abaküs Yayınları</p>
+                            <div class="pub-tags">
+                                <span class="pub-tag">Social Networks</span>
+                                <span class="pub-tag">History</span>
+                                <span class="pub-tag">Technology</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2015 -->
+                    <div class="pub-year-section">
+                        <h3 class="pub-year">[2015]</h3>
+                        <div class="publication-item">
+                            <div class="pub-header">
+                                <span class="pub-type">[BOOK]</span>
+                                <span class="pub-citations">📌 4 citations</span>
+                            </div>
+                            <h4 class="pub-title">Appinventor ile mobil uygulama geliştirme</h4>
+                            <p class="pub-authors"><strong>B Ayan</strong></p>
+                            <p class="pub-venue">Abaküs Yayınevi</p>
+                            <div class="pub-tags">
+                                <span class="pub-tag">Mobile Dev</span>
+                                <span class="pub-tag">AppInventor</span>
+                                <span class="pub-tag">Education</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="terminal-line" style="margin-top: 2rem; color: #00ff41;">
+                    <span class="prompt-symbol">$</span> echo "Total: 8 publications | View more at Google Scholar"
+                </p>
+                <a href="https://scholar.google.com/citations?user=VHGqzNMAAAAJ&hl=tr" target="_blank" class="scholar-link">
+                    <span class="link-icon">🔗</span> View Full Profile on Google Scholar
+                </a>
+            </div>
+        </section>
+
+        <!-- Conferences Section -->
+        <section class="conferences terminal-window" id="conferences">
+            <div class="terminal-header">
+                <span class="terminal-title">~/conferences/speaking-engagements.log</span>
+                <span class="terminal-badge">tail -n 150</span>
+            </div>
+            <div class="terminal-content">
+                <p class="terminal-line"><span class="prompt-symbol">$</span> awk '{sum+=$1} END {print "Total:", sum, "conferences"}' conferences.log</p>
+                <div class="conferences-stats">
+                    <div class="conf-stat">
+                        <span class="conf-icon">🏛️</span>
+                        <div class="conf-content">
+                            <span class="conf-number">50+</span>
+                            <span class="conf-label">Kamu Kurumları</span>
+                            <span class="conf-desc">// Government Institutions & Public Sector</span>
+                        </div>
+                    </div>
+                    <div class="conf-stat">
+                        <span class="conf-icon">🎓</span>
+                        <div class="conf-content">
+                            <span class="conf-number">50+</span>
+                            <span class="conf-label">Üniversiteler</span>
+                            <span class="conf-desc">// Universities & Academic Institutions</span>
+                        </div>
+                    </div>
+                    <div class="conf-stat">
+                        <span class="conf-icon">🏢</span>
+                        <div class="conf-content">
+                            <span class="conf-number">50+</span>
+                            <span class="conf-label">Özel Şirketler</span>
+                            <span class="conf-desc">// Private Companies & Corporations</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="conference-summary">
+                    <p class="terminal-line"><span class="prompt-symbol">$</span> cat conference_summary.txt</p>
+                    <div class="code-block">
+                        <pre><code><span class="comment"># Conference & Speaking Engagements Summary</span>
+<span class="comment"># Total: 150+ events across Turkey and internationally</span>
+
+<span class="keyword">TOPICS</span>:
+  ├─ Blockchain Technology & Web3
+  ├─ Artificial Intelligence & Machine Learning
+  ├─ Digital Transformation
+  ├─ Cybersecurity
+  ├─ Innovation & Entrepreneurship
+  └─ Future of Technology
+
+<span class="keyword">AUDIENCE</span>:
+  ├─ Government Officials & Policy Makers
+  ├─ University Students & Academics
+  ├─ Tech Professionals & Developers
+  ├─ Business Leaders & Executives
+  └─ Startup Founders & Entrepreneurs
+
+<span class="keyword">IMPACT</span>:
+  ├─ Reached <span class="number">10,000+</span> participants
+  ├─ Inspired next generation of tech leaders
+  └─ Contributed to Turkey's digital ecosystem</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact terminal-window" id="contact">
+            <div class="terminal-header">
+                <span class="terminal-title">~/contact/connect.sh</span>
+                <span class="terminal-badge">chmod +x</span>
+            </div>
+            <div class="terminal-content">
+                <p class="terminal-line"><span class="prompt-symbol">$</span> ./establish_connection.sh</p>
+                <div class="code-block">
+                    <pre><code><span class="comment"># Establishing secure connection...</span>
+<span class="comment"># Encryption: AES-256</span>
+<span class="comment"># Protocol: HTTPS/TLS 1.3</span>
+
+<span class="keyword">const</span> contactInfo = {
+  email: <span class="string">"web3tr@protonmail.com"</span>,
+  website: <span class="string">"https://bugraayan.com"</span>,
+  location: <span class="string">"Ankara, Turkey"</span>,
+  timezone: <span class="string">"UTC+3"</span>,
+  pgp_key: <span class="string">"Available upon request"</span>
+};
+
+<span class="comment">// Social Protocols</span>
+<span class="keyword">const</span> social = {
+  github: <span class="string">"@bugraayan"</span>,
+  linkedin: <span class="string">"/in/bugraayan"</span>,
+  twitter: <span class="string">"@bugraayan"</span>
+};</code></pre>
+                </div>
+                <div class="contact-grid">
+                    <a href="mailto:web3tr@protonmail.com" class="contact-link">
+                        <span class="link-icon">📧</span>
+                        <span class="link-text">EMAIL</span>
+                        <span class="link-arrow">→</span>
+                    </a>
+                    <a href="https://bugraayan.com" class="contact-link" target="_blank">
+                        <span class="link-icon">🌐</span>
+                        <span class="link-text">WEBSITE</span>
+                        <span class="link-arrow">→</span>
+                    </a>
+                </div>
+                <p class="terminal-line" style="margin-top: 2rem; color: #00ff41;">
+                    <span class="prompt-symbol">$</span> echo "Connection established successfully!"
+                </p>
+            </div>
+        </section>
+
+        <!-- Footer Terminal -->
+        <footer class="footer-terminal">
+            <div class="footer-content">
+                <p><span class="prompt-symbol">$</span> uptime</p>
+                <p class="footer-text">
+                    System online since 1989 | © 2025 Buğra Ayan | Made with <span class="heart">&lt;3</span> and lots of ☕
+                </p>
+                <p class="footer-binary">01000010 01110101 01100111 01110010 01100001 00100000 01000001 01111001 01100001 01101110</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
